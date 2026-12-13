@@ -1,0 +1,23 @@
+:root{--bg:#07120d;--panel:#0c1f16;--panel2:#08170f;--line:#1d3a2a;--accent:#10b981;--accent2:#34d399;--text:#e7f5ee;--muted:#8fb8a4;--err:#f87171;--warn:#fbbf24;--notice:#60a5fa;--gold:#f5c518}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text)}
+a{color:var(--accent2)}button{font:inherit;cursor:pointer;border:0;border-radius:10px;padding:9px 14px;font-weight:700}
+.btn{background:var(--accent);color:#04120b}.btn:hover{background:var(--accent2)}
+.btn2{background:#123626;color:var(--text)}.btn2:hover{background:#17452f}
+.btn-danger{background:#3a1414;color:#fca5a5}.btn-gold{background:var(--gold);color:#1a1400}
+input,select{background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:9px;padding:8px 10px;font:inherit}
+.badge{display:inline-block;background:#123626;color:var(--accent2);font-size:10px;font-weight:800;border-radius:12px;padding:2px 8px}
+.badge-free{background:var(--accent);color:#04120b}
+.muted{color:var(--muted);font-size:12px}.err{color:var(--err)}.warn{color:var(--warn)}.notice{color:var(--notice)}.ok{color:var(--accent2)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th,td{padding:7px 9px;border-top:1px solid var(--line);text-align:left;vertical-align:top;word-break:break-all}
+th{background:#123626;color:#a7f3d0;cursor:pointer;white-space:nowrap}
+tr.row:hover{background:#0f2a1c}tr.row{cursor:pointer}
+.tabs{display:flex;gap:7px;flex-wrap:wrap}.tab{background:#123626;color:var(--text);padding:6px 12px;border-radius:8px;font-size:12px}
+.tab.active{background:var(--accent);color:#04120b}
+.stat{background:var(--panel2);border-radius:10px;padding:9px;text-align:center;min-width:92px}
+.stat b{font-size:17px;display:block}.stat span{font-size:10px;color:var(--muted)}
+.issue{border-radius:8px;padding:9px 11px;margin-top:7px;font-size:12px;background:var(--panel2)}
+.issue.error{border-left:3px solid var(--err)}.issue.warning{border-left:3px solid var(--warn)}.issue.notice{border-left:3px solid var(--notice)}
+progress{width:100%;height:10px;accent-color:var(--accent)}
+pre{white-space:pre-wrap;word-break:break-all;font-size:11px;background:var(--panel2);border-radius:10px;padding:10px}

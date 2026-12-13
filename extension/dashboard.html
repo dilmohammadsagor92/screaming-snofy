@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<title>Screaming Snofy — Dashboard</title><link rel="stylesheet" href="styles.css">
+<style>body{padding:18px;max-width:1280px;margin:auto}
+.head{display:flex;align-items:center;gap:11px}.head img{width:44px;height:44px;border-radius:11px}
+.controls{display:flex;gap:9px;flex-wrap:wrap;align-items:end;margin-top:14px}
+.controls label{font-size:11px;color:var(--muted);display:block;margin-bottom:4px}
+.stats{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:16px 0 10px}
+#detail{display:none;margin-top:12px}.hidden{display:none}
+.scroll{overflow:auto;max-height:62vh;border:1px solid var(--line);border-radius:12px}
+</style></head><body>
+<div class="head"><img src="icons/icon128.png" alt="">
+<div><b style="font-size:21px">🐶 Screaming Snofy</b>
+<div class="muted">Free SEO Site Crawler — no paid options, no limits, no account</div></div>
+<span class="badge badge-free" style="margin-left:auto">100% FREE</span></div>
+
+<div class="card controls">
+<div style="flex:2;min-width:260px"><label>Start URL</label><input id="startUrl" style="width:100%" placeholder="https://example.com/"></div>
+<div><label>Max pages</label><input id="maxPages" type="number" value="500" min="1" max="100000" style="width:100px"></div>
+<div><label>Max depth</label><input id="maxDepth" type="number" value="10" min="0" max="50" style="width:90px"></div>
+<div><label>Concurrency</label><input id="concurrency" type="number" value="5" min="1" max="20" style="width:100px"></div>
+<button class="btn" id="startBtn">🕷 Start Crawl</button>
+<button class="btn2" id="pauseBtn" disabled>Pause</button>
+<button class="btn-danger" id="stopBtn" disabled>Stop</button>
+</div>
+<div id="progressWrap" class="hidden" style="margin-top:12px">
+<progress id="prog" value="0" max="100"></progress>
+<div class="muted" id="progText"></div></div>
+
+<div class="stats" id="stats"></div>
+
+<div class="toolbar">
+<div class="tabs" id="tabs">
+<button class="tab active" data-view="internal">Internal</button>
+<button class="tab" data-view="issues">Issues</button>
+<button class="tab" data-view="images">Images</button>
+<button class="tab" data-view="links">Links</button>
+<button class="tab" data-view="sitemap">Sitemap / Robots</button>
+</div>
+<input id="search" placeholder="Search / filter…" style="flex:1;min-width:160px">
+<select id="sevFilter" class="hidden"><option value="">All severities</option><option>error</option><option>warning</option><option>notice</option></select>
+<button class="btn-gold" id="csvBtn">⬇ Export CSV</button>
+<button class="btn2" id="jsonBtn">Export JSON</button>
+<button class="btn2" id="copyBtn">Copy Summary</button>
+</div>
+<div id="view"></div>
+<div class="card" id="detail"></div>
+<div class="muted" style="margin-top:14px">Screaming Snofy · MIT · All data stays in your browser — no tracking, no server.
+Crawl sees server HTML; JS-rendered content is fully visible only in Page Audit of the open tab.</div>
+<script src="lib/core.js"></script><script src="dashboard.js"></script></body></html>

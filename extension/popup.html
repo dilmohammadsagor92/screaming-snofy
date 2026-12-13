@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<title>Screaming Snofy</title><link rel="stylesheet" href="styles.css">
+<style>body{width:340px;padding:14px}.head{display:flex;align-items:center;gap:9px}.head img{width:34px;height:34px;border-radius:9px}
+.score{display:flex;align-items:center;gap:14px;margin-top:12px}
+.ring{width:68px;height:68px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}
+.ring div{width:52px;height:52px;border-radius:50%;background:var(--panel);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px}
+.grid{display:flex;gap:8px;margin-top:10px}.grid button{flex:1}
+#audit{margin-top:12px;font-size:12px;line-height:1.65;max-height:260px;overflow:auto}
+.kv{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding:5px 0}
+.kv b{text-align:right;word-break:break-all}</style></head><body>
+<div class="head"><img src="icons/icon48.png" alt=""><div><b style="font-size:16px">🐶 Screaming Snofy</b>
+<div class="muted">Free SEO Crawler</div></div><span class="badge badge-free" style="margin-left:auto">100% FREE</span></div>
+<div class="card" style="margin-top:12px;padding:10px"><div class="muted">Current tab</div>
+<div id="tabUrl" style="font-size:12px;word-break:break-all">Loading…</div></div>
+<div class="score"><div class="ring" id="ring" style="background:conic-gradient(var(--accent) 0 0%,#1d3a2a 0 100%)"><div id="scoreNum">–</div></div>
+<div style="font-size:12px;line-height:1.9"><span class="err">● <span id="cErr">0</span> Errors</span><br>
+<span class="warn">● <span id="cWarn">0</span> Warnings</span><br>
+<span class="notice">● <span id="cNotice">0</span> Notices</span></div></div>
+<button class="btn" id="crawlBtn" style="width:100%;margin-top:12px">🕷 Start Site Crawl</button>
+<div class="grid"><button class="btn2" id="auditBtn">Page Audit</button>
+<button class="btn2" id="dashBtn">Dashboard ↗</button></div>
+<div id="audit"></div>
+<div class="muted" style="text-align:center;margin-top:11px">No limit · No account · No paid plan · Data stays in your browser</div>
+<script src="lib/core.js"></script><script src="popup.js"></script></body></html>
